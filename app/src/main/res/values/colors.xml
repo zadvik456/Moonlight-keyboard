@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Material 3 baseline palette (light). These values are replaced by the
+        wallpaper-derived system palette on Android 12+ (see values-v31) and by
+        the dark palette in values-night.
+    -->
+    <color name="m3_primary">#6750A4</color>
+    <color name="m3_on_primary">#FFFFFF</color>
+    <color name="m3_primary_container">#EADDFF</color>
+    <color name="m3_on_primary_container">#21005D</color>
+    <color name="m3_surface">#FFFBFE</color>
+    <color name="m3_on_surface">#1C1B1F</color>
+    <color name="m3_surface_variant">#E7E0EC</color>
+    <color name="m3_on_surface_variant">#49454F</color>
+    <color name="m3_outline">#79747E</color>
+    <color name="m3_ripple">#1F6750A4</color>
+</resources>
